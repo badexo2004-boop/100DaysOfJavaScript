@@ -1,3 +1,4 @@
+const prompt = require("prompt-sync")();
 let seats = [
     [false, false, false, false, false],
     [false, false, false, false, false]
