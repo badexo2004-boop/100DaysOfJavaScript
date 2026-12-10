@@ -8,12 +8,12 @@ let planeFull = false;
 
 while (planeFull === false) {
 
-    let choice = Number(prompt("Please type 1 for First Class and Please type 2 for Economy. Type 0 to stop."));
+    let choice = prompt("Please type 1 for First Class and Please type 2 for Economy. Type 0 to stop.");
 
-    if (choice === 0) {
+    if (choice === "0") {
         console.log("Thank you. Goodbye.");
         planeFull = true;
-    } else if (choice === 1) {
+    } else if (choice === "1") {
         let seatColumn = -1;
 
         for (let column = 0; column <= 4; column++) {
@@ -52,7 +52,7 @@ while (planeFull === false) {
                 console.log("Next flight leaves in 3 hours.");
             }
         }
-    } else if (choice === 2) {
+    } else if (choice === "2") {
         let seatColumn = -1;
 
         for (let column = 0; column <= 4; column++) {
